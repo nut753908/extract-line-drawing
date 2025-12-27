@@ -12,8 +12,8 @@ import mss
 
 
 def sobel_operator(gray):
-  sobelx = cv2.Sobel(gray, cv2.CV_64F, 1, 0, ksize=3)
-  sobely = cv2.Sobel(gray, cv2.CV_64F, 0, 1, ksize=3)
+  sobelx = cv2.Sobel(gray, cv2.CV_64F, 1, 0, ksize=1)
+  sobely = cv2.Sobel(gray, cv2.CV_64F, 0, 1, ksize=1)
   gradient_magnitude = cv2.magnitude(sobelx, sobely)
   gradient_magnitude = cv2.convertScaleAbs(gradient_magnitude)
   return gradient_magnitude
