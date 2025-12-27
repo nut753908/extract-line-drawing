@@ -45,6 +45,6 @@ with mss.mss() as sct:
 
     # show
     cv2.imshow("sample", inverted)
-    if cv2.waitKey(25) & 0xFF == ord("q"):
+    if cv2.waitKey(1) & 0xFF == ord("q"):
       cv2.destroyAllWindows()
       break
