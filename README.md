@@ -6,6 +6,8 @@ Captures the screen continuously in real time and extracts line drawings. The mo
 
 https://github.com/user-attachments/assets/eb600ec5-6da0-4971-b84a-9528549af17f
 
+\* I made this to find reference materials for shapes only.
+
 ## Windows execution example (for developers)
 
 1. Follow [this link](https://learn.microsoft.com/en-us/windows/python/scripting) to install Python and Git.

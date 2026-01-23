@@ -6,6 +6,8 @@
 
 https://github.com/user-attachments/assets/eb600ec5-6da0-4971-b84a-9528549af17f
 
+※形状のみの参考資料を探すために作りました。
+
 ## Windows実行例 (開発者向け)
 
 1. [このリンク](https://learn.microsoft.com/ja-jp/windows/python/scripting)に従って、PythonとGitをインストールしてください。
