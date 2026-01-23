@@ -6,7 +6,7 @@ Captures the screen continuously in real time and extracts line drawings. The mo
 
 https://github.com/user-attachments/assets/eb600ec5-6da0-4971-b84a-9528549af17f
 
-\* I made this to find reference materials for shapes only.
+\* This was created to block out color and texture information and search for references for shapes.
 
 ## Windows execution example (for developers)
 
